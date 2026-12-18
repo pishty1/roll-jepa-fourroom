@@ -1,0 +1,4 @@
+training_seed,direct_hit,manual_door1,manual_hit,hybrid_door1,hybrid_hit,min_waypoint_gap_px,min_waypoint_move,first_wall_move,wall_moves,nearest_goal_px
+8,,38,112,,,35.0464832708777,72,8,203,102.95549911961385
+9,,36,110,,,35.85395579492793,180,9,202,103.27024777731435
+10,,36,108,,,38.65657123387504,198,8,203,104.40324066448234

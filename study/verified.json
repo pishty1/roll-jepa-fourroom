@@ -1,0 +1,74 @@
+{
+  "protocol": "ac8fe270b315829be1267f05665c14ff9b79ace4653a48592de656177a7bab77",
+  "receipt": "1bfe7cdf4c878b723f84456ef6ed9b14b4c7581bebeb72bacbc4695a9c2d0898",
+  "issued": 4200,
+  "seconds": 3622.1465052919993,
+  "tally": {
+    "general": {
+      "n": 8,
+      "hits": {
+        "plain": 7,
+        "sadl": 7,
+        "roll8": 7,
+        "roll9": 6,
+        "roll10": 7
+      },
+      "roll_average": 6.666666666666667
+    },
+    "boundary": {
+      "n": 2,
+      "hits": {
+        "plain": 1,
+        "sadl": 2,
+        "roll8": 2,
+        "roll9": 2,
+        "roll10": 2
+      },
+      "roll_average": 2.0
+    },
+    "all": {
+      "n": 10,
+      "hits": {
+        "plain": 8,
+        "sadl": 9,
+        "roll8": 9,
+        "roll9": 8,
+        "roll10": 9
+      },
+      "roll_average": 8.666666666666666
+    }
+  },
+  "common": [
+    "R0159",
+    "R0482",
+    "B0186",
+    "R0501",
+    "R0789",
+    "R1064",
+    "R0146"
+  ],
+  "means": {
+    "plain": {
+      "hit": 161.85714285714286,
+      "travel": 337.9522061259965
+    },
+    "sadl": {
+      "hit": 156.28571428571428,
+      "travel": 326.35725341450336
+    },
+    "roll8": {
+      "hit": 60.0,
+      "travel": 147.20123827516272
+    },
+    "roll9": {
+      "hit": 58.714285714285715,
+      "travel": 144.92821055123264
+    },
+    "roll10": {
+      "hit": 59.57142857142857,
+      "travel": 146.59081647968546
+    }
+  },
+  "scores": "a256fb67e3efcc2a68d5684e7830a898a292b7e9caec5ee632e61acfb7c3f608",
+  "paths": "085267d00011bc6046a04aac1426ae6b4541dfed584d40355610f00e5e949878"
+}

@@ -1,0 +1,68 @@
+{
+  "protocol": "cd59d6df99dee30e45ae7347e8a9e9ccbfd5955fc32175d9f322a1347b254957",
+  "receipt": "514172593fbf7af2344d057de95a6866f907283d43b93ba64a1fbd19e4cbcb80",
+  "issued": 630,
+  "results": {
+    "8": {
+      "doors": [
+        38,
+        75,
+        104
+      ],
+      "hit": 112,
+      "closest": 6.8299076097961215,
+      "closest_move": 118,
+      "at_switch": [
+        171.2855987548828,
+        120.70092010498047
+      ],
+      "first_real_command": 39,
+      "travel": 268.4489522217627,
+      "contacts": 0,
+      "max_error": 0.0,
+      "decisions": 25,
+      "original_hit": null
+    },
+    "9": {
+      "doors": [
+        36,
+        71,
+        101
+      ],
+      "hit": 110,
+      "closest": 7.87035480764212,
+      "closest_move": 115,
+      "at_switch": [
+        170.13856506347656,
+        122.77194213867188
+      ],
+      "first_real_command": 37,
+      "travel": 269.5574017329962,
+      "contacts": 0,
+      "max_error": 0.0,
+      "decisions": 24,
+      "original_hit": null
+    },
+    "10": {
+      "doors": [
+        36,
+        70,
+        101
+      ],
+      "hit": 108,
+      "closest": 4.2843877902258,
+      "closest_move": 114,
+      "at_switch": [
+        167.5279541015625,
+        122.22541046142578
+      ],
+      "first_real_command": 37,
+      "travel": 263.20967320973773,
+      "contacts": 0,
+      "max_error": 0.0,
+      "decisions": 24,
+      "original_hit": null
+    }
+  },
+  "paths": "69ba005875eaa51093da79049b9679885b064bdb731ff4939a2dbb8c23d11808"
+}

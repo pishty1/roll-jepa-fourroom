@@ -1,0 +1,16 @@
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.log
+*.jsonl
+__pycache__/
+.venv/
+.DS_Store
