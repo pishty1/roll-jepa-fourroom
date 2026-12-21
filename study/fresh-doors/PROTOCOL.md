@@ -1,0 +1,17 @@
+# Fresh FourRoom door positions
+
+One paired local comparison of the original autonomous navigator against the same navigator with current-picture steering. Use the two unchanged modules navigator.py and short-memory/feedback.py (memory disabled) from the prior verified steering-transfer study. Both read the current camera image and active visual target. The frozen epoch-44 Roll-JEPA weights for seeds 8, 9 and 10 predict nine movements at a time. Observe after every command and truncate the block if the visual waypoint changes. No simulator state, collision signal, prior outcome, future frame or true coordinates feed control.
+
+## Prospective sample
+
+PCG64 2026122101. Generate 40 distinct layouts with the standard wall thickness, door size and collision rules. Use 20 layouts where the old centre remains inside the opening (13 or 16 pixels either way) and 20 where it is blocked (18 or 19 toward the perimeter, 22 or 26 toward the middle, within the simulator clearance limits). Each group has four layouts per closure including none. Each open door gets every offset once per closure. Mix inward and outward shifts and at least two magnitudes on each map. No opening uses the old 0, 10 or 20 px offsets. All doors stay fixed during an episode.
+
+Assign six one-door, six two-door and eight three-door routes per group. Draw ordered room pairs without replacement within closure, distance and group. Generate fresh endpoints in the usual room interiors and fresh distractors. Use previous demonstration and pilot exclusions plus the full 1,440-case set and wall probes. Require at least one pixel separation for each endpoint and at least twelve pixels for one endpoint of every pair in either direction against all previous and new routes regardless of closure. Freeze the manifest before inference. No replacement after freeze. One route per layout. Compare controllers within each pair. Differences between groups can also reflect the routes sampled.
+
+## Test and scoring
+
+Each arm runs from move zero to 210 even after arrival. Alternate arm order. Same initial and goal pictures, blue motion and reset within each layout across all six runs. CPU float32, three threads with shared lock and idle checks. One execution, 240 episodes, at most 50,400 issued commands counting unmatched entries. Preserve partial ledgers on error. No retries, cloud, training, tuning or deployment.
+
+Primary measure is first distance strictly below 16 pixels by move 210. Report wins and regressions, each seed, both groups, all three seeds on the same layout and overall. Also measure radius while fully inside the destination room, entry to that room, steering use before arrival, clipped moves, travel and moves on shared successes, and mean first-hit cost charging misses 210. Report a descriptive 95% percentile interval for the overall paired success difference, 20,000 resamples of whole layouts within each group x door-count stratum, three seeds kept together, PCG64 2026122102. These are 40 layouts and three fixed models.
+
+Preflight the reset, wall masks, room connections and old-centre collision geometry without stepping or using predictions. Verify hashes, weights, blue paths and journals, replay physical trajectories and goal flags exactly, reconstruct decision pictures and target switches, regenerate commands within 0.00005 and verify identical trajectories through first steering activation. Verification is offline.

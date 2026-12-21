@@ -1,0 +1,14 @@
+{
+  "protocol": "3f6256df050d1a7a2e521b4a243c5578124ae91f0c88d64597c23153cb90c9ec",
+  "receipt": "81922b2f2f004ad284f7759f5c66709e4e2fb2288776a42d0aa46d897536dd22",
+  "max_error": 3.0994415283203125e-06,
+  "blocks": 1480,
+  "images": 3436,
+  "decisions": 155,
+  "issued": 0,
+  "files": {
+    "decoding.csv": "148fada8c02a038010a98159d385d7dc2b607a39d7e6fc0a4617f97e82612af0",
+    "steering.csv": "ba764f217a6c4fd767579f8eee23eff0509d1478b8da609b5ac91bba4f02b71c",
+    "contrasts.csv": "ba15fadd1f629b34ed4b47c2ddcba8b5e783656e5e3779f8a4d1b27d74c7b9bf"
+  }
+}

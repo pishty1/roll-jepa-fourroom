@@ -1,0 +1,545 @@
+{
+  "protocol": "ee64e9f69b7f9c2e90136ed425bc973fd6b0f9b49b7aff128ed7da3b188bfbb9",
+  "receipt": "394341117205f1cca54d45c96e33029d08ceecf975d5f1bc565f26c535bf80af",
+  "issued": 5670,
+  "baseline_replayed": 5670,
+  "summary": {
+    "all": {
+      "n": 27,
+      "shared": 26,
+      "lost": [],
+      "gained": [
+        [
+          "R0210",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 26,
+        "hit": 62.42307692307692,
+        "travel": 151.5150031786266,
+        "contacts": 0.6153846153846154
+      },
+      "auto": {
+        "hits": 27,
+        "hit": 64.92307692307692,
+        "travel": 159.20473961295028,
+        "contacts": 0.5769230769230769
+      },
+      "hit_counts": [
+        5,
+        6,
+        15
+      ],
+      "travel_counts": [
+        5,
+        0,
+        21
+      ]
+    },
+    "id-B0123": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 81.66666666666667,
+        "travel": 199.3763129957807,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 89.0,
+        "travel": 213.3625093857686,
+        "contacts": 5.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0186": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 68.66666666666667,
+        "travel": 169.06448517077737,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 79.0,
+        "travel": 189.47296598825707,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0146": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 51.333333333333336,
+        "travel": 118.95040957072028,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 47.666666666666664,
+        "travel": 116.87853583162155,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        2,
+        0,
+        1
+      ]
+    },
+    "id-R0159": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 61.333333333333336,
+        "travel": 152.46955031507517,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 61.0,
+        "travel": 152.4445793787883,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        2,
+        0
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0210": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [
+        [
+          "R0210",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 2,
+        "hit": 65.0,
+        "travel": 135.1096432571917,
+        "contacts": 8.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 65.5,
+        "travel": 157.32171072219757,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        0,
+        1
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0482": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 44.333333333333336,
+        "travel": 110.16890422778334,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 45.0,
+        "travel": 111.57711262347736,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        1,
+        2
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0501": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 62.333333333333336,
+        "travel": 153.61395387443181,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 67.0,
+        "travel": 166.037813190989,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0789": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 53.0,
+        "travel": 132.1033980543623,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 53.0,
+        "travel": 132.19746237652143,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        3,
+        0
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R1064": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 75.0,
+        "travel": 187.30991783437184,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 77.33333333333333,
+        "travel": 192.92229072201408,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "doors-1": {
+      "n": 12,
+      "shared": 12,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 12,
+        "hit": 52.5,
+        "travel": 128.42306554198527,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 12,
+        "hit": 51.666666666666664,
+        "travel": 128.27442255260215,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        4,
+        6,
+        2
+      ],
+      "travel_counts": [
+        5,
+        0,
+        7
+      ]
+    },
+    "doors-2": {
+      "n": 9,
+      "shared": 8,
+      "lost": [],
+      "gained": [
+        [
+          "R0210",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 8,
+        "hit": 67.75,
+        "travel": 161.62386270509927,
+        "contacts": 2.0
+      },
+      "auto": {
+        "hits": 9,
+        "hit": 70.5,
+        "travel": 173.94046664792552,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        0,
+        7
+      ],
+      "travel_counts": [
+        0,
+        0,
+        8
+      ]
+    },
+    "doors-3": {
+      "n": 6,
+      "shared": 6,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 6,
+        "hit": 75.16666666666667,
+        "travel": 184.22039908327903,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 6,
+        "hit": 84.0,
+        "travel": 201.41773768701285,
+        "contacts": 2.5
+      },
+      "hit_counts": [
+        0,
+        0,
+        6
+      ],
+      "travel_counts": [
+        0,
+        0,
+        6
+      ]
+    },
+    "panel-boundary": {
+      "n": 6,
+      "shared": 6,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 6,
+        "hit": 75.16666666666667,
+        "travel": 184.22039908327903,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 6,
+        "hit": 84.0,
+        "travel": 201.41773768701285,
+        "contacts": 2.5
+      },
+      "hit_counts": [
+        0,
+        0,
+        6
+      ],
+      "travel_counts": [
+        0,
+        0,
+        6
+      ]
+    },
+    "panel-general": {
+      "n": 21,
+      "shared": 20,
+      "lost": [],
+      "gained": [
+        [
+          "R0210",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 20,
+        "hit": 58.6,
+        "travel": 141.70338440723089,
+        "contacts": 0.8
+      },
+      "auto": {
+        "hits": 21,
+        "hit": 59.2,
+        "travel": 146.5408401907315,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        5,
+        6,
+        9
+      ],
+      "travel_counts": [
+        5,
+        0,
+        15
+      ]
+    },
+    "seed-8": {
+      "n": 9,
+      "shared": 9,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 9,
+        "hit": 63.44444444444444,
+        "travel": 152.59950449972064,
+        "contacts": 1.0
+      },
+      "auto": {
+        "hits": 9,
+        "hit": 65.11111111111111,
+        "travel": 159.63770038638756,
+        "contacts": 0.3333333333333333
+      },
+      "hit_counts": [
+        3,
+        2,
+        4
+      ],
+      "travel_counts": [
+        2,
+        0,
+        7
+      ]
+    },
+    "seed-9": {
+      "n": 9,
+      "shared": 8,
+      "lost": [],
+      "gained": [
+        [
+          "R0210",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 8,
+        "hit": 61.5,
+        "travel": 151.66364116220117,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 9,
+        "hit": 64.75,
+        "travel": 159.059992185667,
+        "contacts": 0.75
+      },
+      "hit_counts": [
+        1,
+        2,
+        5
+      ],
+      "travel_counts": [
+        2,
+        0,
+        6
+      ]
+    },
+    "seed-10": {
+      "n": 9,
+      "shared": 9,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 9,
+        "hit": 62.22222222222222,
+        "travel": 150.29837920546623,
+        "contacts": 0.7777777777777778
+      },
+      "auto": {
+        "hits": 9,
+        "hit": 64.88888888888889,
+        "travel": 158.90044321932038,
+        "contacts": 0.6666666666666666
+      },
+      "hit_counts": [
+        1,
+        2,
+        6
+      ],
+      "travel_counts": [
+        1,
+        0,
+        8
+      ]
+    }
+  },
+  "totals": {
+    "blocks": 661,
+    "switches": 48,
+    "pending": 0,
+    "discrepancies": 2
+  },
+  "scores": "a795fd7cf812b87633fbea3f07ed0e6f6dd089be46cff3d444b133ade6572610",
+  "paths": "f857d293926388f84f1ddad4831e0f3e924886f5cf94525b1a787dd86244eb27"
+}

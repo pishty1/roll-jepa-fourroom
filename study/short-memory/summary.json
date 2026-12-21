@@ -1,0 +1,1039 @@
+{
+  "surprise": {
+    "original": {
+      "n": 48,
+      "block": 48,
+      "clear": 37,
+      "recover": 37,
+      "held": 45,
+      "goal": 35,
+      "after": 34,
+      "corrections": 0,
+      "alerts": 0,
+      "move_cost": 46.6667,
+      "clear_cost": 42.9167,
+      "mean_clips": 31.9375,
+      "all3": 10,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 16,
+          "clear": 13,
+          "recover": 13,
+          "held": 16,
+          "goal": 13,
+          "after": 13,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 40.4375,
+          "clear_cost": 37.625,
+          "mean_clips": 30.0625,
+          "all3": 13
+        },
+        "9": {
+          "n": 16,
+          "block": 16,
+          "clear": 11,
+          "recover": 11,
+          "held": 15,
+          "goal": 10,
+          "after": 9,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 53.9375,
+          "clear_cost": 50.3125,
+          "mean_clips": 35.0,
+          "all3": 11
+        },
+        "10": {
+          "n": 16,
+          "block": 16,
+          "clear": 13,
+          "recover": 13,
+          "held": 14,
+          "goal": 12,
+          "after": 12,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 45.625,
+          "clear_cost": 40.8125,
+          "mean_clips": 30.75,
+          "all3": 13
+        }
+      }
+    },
+    "current": {
+      "n": 48,
+      "block": 48,
+      "clear": 47,
+      "recover": 47,
+      "held": 45,
+      "goal": 45,
+      "after": 44,
+      "corrections": 43,
+      "alerts": 43,
+      "move_cost": 24.9167,
+      "clear_cost": 22.4167,
+      "mean_clips": 9.8542,
+      "all3": 15,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 16,
+          "clear": 16,
+          "recover": 16,
+          "held": 16,
+          "goal": 16,
+          "after": 16,
+          "corrections": 15,
+          "alerts": 15,
+          "move_cost": 20.625,
+          "clear_cost": 19.625,
+          "mean_clips": 10.0625,
+          "all3": 16
+        },
+        "9": {
+          "n": 16,
+          "block": 16,
+          "clear": 15,
+          "recover": 15,
+          "held": 15,
+          "goal": 14,
+          "after": 13,
+          "corrections": 13,
+          "alerts": 13,
+          "move_cost": 28.625,
+          "clear_cost": 26.4375,
+          "mean_clips": 9.8125,
+          "all3": 15
+        },
+        "10": {
+          "n": 16,
+          "block": 16,
+          "clear": 16,
+          "recover": 16,
+          "held": 14,
+          "goal": 15,
+          "after": 15,
+          "corrections": 15,
+          "alerts": 15,
+          "move_cost": 25.5,
+          "clear_cost": 21.1875,
+          "mean_clips": 9.6875,
+          "all3": 16
+        }
+      }
+    },
+    "memory": {
+      "n": 48,
+      "block": 48,
+      "clear": 47,
+      "recover": 47,
+      "held": 45,
+      "goal": 45,
+      "after": 44,
+      "corrections": 43,
+      "alerts": 43,
+      "move_cost": 24.9167,
+      "clear_cost": 22.4167,
+      "mean_clips": 9.8542,
+      "all3": 15,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 16,
+          "clear": 16,
+          "recover": 16,
+          "held": 16,
+          "goal": 16,
+          "after": 16,
+          "corrections": 15,
+          "alerts": 15,
+          "move_cost": 20.625,
+          "clear_cost": 19.625,
+          "mean_clips": 10.0625,
+          "all3": 16
+        },
+        "9": {
+          "n": 16,
+          "block": 16,
+          "clear": 15,
+          "recover": 15,
+          "held": 15,
+          "goal": 14,
+          "after": 13,
+          "corrections": 13,
+          "alerts": 13,
+          "move_cost": 28.625,
+          "clear_cost": 26.4375,
+          "mean_clips": 9.8125,
+          "all3": 15
+        },
+        "10": {
+          "n": 16,
+          "block": 16,
+          "clear": 16,
+          "recover": 16,
+          "held": 14,
+          "goal": 15,
+          "after": 15,
+          "corrections": 15,
+          "alerts": 15,
+          "move_cost": 25.5,
+          "clear_cost": 21.1875,
+          "mean_clips": 9.6875,
+          "all3": 16
+        }
+      }
+    },
+    "original_current": {
+      "clear": {
+        "gained": [
+          "W05-8",
+          "W09-8",
+          "W10-8",
+          "W05-9",
+          "W09-9",
+          "W10-9",
+          "W11-9",
+          "W05-10",
+          "W10-10",
+          "W16-10"
+        ],
+        "lost": []
+      },
+      "goal": {
+        "gained": [
+          "W05-8",
+          "W09-8",
+          "W10-8",
+          "W05-9",
+          "W09-9",
+          "W10-9",
+          "W11-9",
+          "W05-10",
+          "W10-10",
+          "W16-10"
+        ],
+        "lost": []
+      },
+      "common": 35,
+      "moves": [
+        30.5714,
+        20.6286
+      ],
+      "px": [
+        32.0898,
+        28.2076
+      ]
+    },
+    "original_memory": {
+      "clear": {
+        "gained": [
+          "W05-8",
+          "W09-8",
+          "W10-8",
+          "W05-9",
+          "W09-9",
+          "W10-9",
+          "W11-9",
+          "W05-10",
+          "W10-10",
+          "W16-10"
+        ],
+        "lost": []
+      },
+      "goal": {
+        "gained": [
+          "W05-8",
+          "W09-8",
+          "W10-8",
+          "W05-9",
+          "W09-9",
+          "W10-9",
+          "W11-9",
+          "W05-10",
+          "W10-10",
+          "W16-10"
+        ],
+        "lost": []
+      },
+      "common": 35,
+      "moves": [
+        30.5714,
+        20.6286
+      ],
+      "px": [
+        32.0898,
+        28.2076
+      ]
+    },
+    "current_memory": {
+      "clear": {
+        "gained": [],
+        "lost": []
+      },
+      "goal": {
+        "gained": [],
+        "lost": []
+      },
+      "common": 45,
+      "moves": [
+        20.5778,
+        20.5778
+      ],
+      "px": [
+        28.2889,
+        28.2889
+      ]
+    }
+  },
+  "held": {
+    "original": {
+      "n": 45,
+      "block": 45,
+      "clear": 34,
+      "recover": 34,
+      "held": 45,
+      "goal": 34,
+      "after": 33,
+      "corrections": 0,
+      "alerts": 0,
+      "move_cost": 45.2444,
+      "clear_cost": 42.9111,
+      "mean_clips": 33.5333,
+      "all3": 10,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 16,
+          "clear": 13,
+          "recover": 13,
+          "held": 16,
+          "goal": 13,
+          "after": 13,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 40.4375,
+          "clear_cost": 37.625,
+          "mean_clips": 30.0625,
+          "all3": 13
+        },
+        "9": {
+          "n": 15,
+          "block": 15,
+          "clear": 10,
+          "recover": 10,
+          "held": 15,
+          "goal": 10,
+          "after": 9,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 51.5333,
+          "clear_cost": 49.6,
+          "mean_clips": 36.8667,
+          "all3": 10
+        },
+        "10": {
+          "n": 14,
+          "block": 14,
+          "clear": 11,
+          "recover": 11,
+          "held": 14,
+          "goal": 11,
+          "after": 11,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 44.0,
+          "clear_cost": 41.7857,
+          "mean_clips": 33.9286,
+          "all3": 11
+        }
+      }
+    },
+    "current": {
+      "n": 45,
+      "block": 45,
+      "clear": 44,
+      "recover": 44,
+      "held": 45,
+      "goal": 44,
+      "after": 43,
+      "corrections": 42,
+      "alerts": 42,
+      "move_cost": 21.6,
+      "clear_cost": 20.9778,
+      "mean_clips": 9.9778,
+      "all3": 15,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 16,
+          "clear": 16,
+          "recover": 16,
+          "held": 16,
+          "goal": 16,
+          "after": 16,
+          "corrections": 15,
+          "alerts": 15,
+          "move_cost": 20.625,
+          "clear_cost": 19.625,
+          "mean_clips": 10.0625,
+          "all3": 16
+        },
+        "9": {
+          "n": 15,
+          "block": 15,
+          "clear": 14,
+          "recover": 14,
+          "held": 15,
+          "goal": 14,
+          "after": 13,
+          "corrections": 13,
+          "alerts": 13,
+          "move_cost": 24.5333,
+          "clear_cost": 24.1333,
+          "mean_clips": 10.0,
+          "all3": 14
+        },
+        "10": {
+          "n": 14,
+          "block": 14,
+          "clear": 14,
+          "recover": 14,
+          "held": 14,
+          "goal": 14,
+          "after": 14,
+          "corrections": 14,
+          "alerts": 14,
+          "move_cost": 19.5714,
+          "clear_cost": 19.1429,
+          "mean_clips": 9.8571,
+          "all3": 14
+        }
+      }
+    },
+    "memory": {
+      "n": 45,
+      "block": 45,
+      "clear": 44,
+      "recover": 44,
+      "held": 45,
+      "goal": 44,
+      "after": 43,
+      "corrections": 42,
+      "alerts": 42,
+      "move_cost": 21.6,
+      "clear_cost": 20.9778,
+      "mean_clips": 9.9778,
+      "all3": 15,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 16,
+          "clear": 16,
+          "recover": 16,
+          "held": 16,
+          "goal": 16,
+          "after": 16,
+          "corrections": 15,
+          "alerts": 15,
+          "move_cost": 20.625,
+          "clear_cost": 19.625,
+          "mean_clips": 10.0625,
+          "all3": 16
+        },
+        "9": {
+          "n": 15,
+          "block": 15,
+          "clear": 14,
+          "recover": 14,
+          "held": 15,
+          "goal": 14,
+          "after": 13,
+          "corrections": 13,
+          "alerts": 13,
+          "move_cost": 24.5333,
+          "clear_cost": 24.1333,
+          "mean_clips": 10.0,
+          "all3": 14
+        },
+        "10": {
+          "n": 14,
+          "block": 14,
+          "clear": 14,
+          "recover": 14,
+          "held": 14,
+          "goal": 14,
+          "after": 14,
+          "corrections": 14,
+          "alerts": 14,
+          "move_cost": 19.5714,
+          "clear_cost": 19.1429,
+          "mean_clips": 9.8571,
+          "all3": 14
+        }
+      }
+    },
+    "original_current": {
+      "clear": {
+        "gained": [
+          "W05-8",
+          "W09-8",
+          "W10-8",
+          "W05-9",
+          "W09-9",
+          "W10-9",
+          "W11-9",
+          "W05-10",
+          "W10-10",
+          "W16-10"
+        ],
+        "lost": []
+      },
+      "goal": {
+        "gained": [
+          "W05-8",
+          "W09-8",
+          "W10-8",
+          "W05-9",
+          "W09-9",
+          "W10-9",
+          "W11-9",
+          "W05-10",
+          "W10-10",
+          "W16-10"
+        ],
+        "lost": []
+      },
+      "common": 34,
+      "moves": [
+        30.7647,
+        19.9412
+      ],
+      "px": [
+        32.2064,
+        27.0179
+      ]
+    },
+    "original_memory": {
+      "clear": {
+        "gained": [
+          "W05-8",
+          "W09-8",
+          "W10-8",
+          "W05-9",
+          "W09-9",
+          "W10-9",
+          "W11-9",
+          "W05-10",
+          "W10-10",
+          "W16-10"
+        ],
+        "lost": []
+      },
+      "goal": {
+        "gained": [
+          "W05-8",
+          "W09-8",
+          "W10-8",
+          "W05-9",
+          "W09-9",
+          "W10-9",
+          "W11-9",
+          "W05-10",
+          "W10-10",
+          "W16-10"
+        ],
+        "lost": []
+      },
+      "common": 34,
+      "moves": [
+        30.7647,
+        19.9412
+      ],
+      "px": [
+        32.2064,
+        27.0179
+      ]
+    },
+    "current_memory": {
+      "clear": {
+        "gained": [],
+        "lost": []
+      },
+      "goal": {
+        "gained": [],
+        "lost": []
+      },
+      "common": 44,
+      "moves": [
+        20.0455,
+        20.0455
+      ],
+      "px": [
+        27.3714,
+        27.3714
+      ]
+    }
+  },
+  "nearer": {
+    "original": {
+      "n": 48,
+      "block": 5,
+      "clear": 42,
+      "recover": 0,
+      "held": 5,
+      "goal": 39,
+      "after": 39,
+      "corrections": 0,
+      "alerts": 0,
+      "move_cost": 26.8125,
+      "clear_cost": 20.875,
+      "mean_clips": 9.0833,
+      "all3": 13,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 2,
+          "clear": 14,
+          "recover": 0,
+          "held": 2,
+          "goal": 14,
+          "after": 14,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 22.3125,
+          "clear_cost": 19.625,
+          "mean_clips": 10.9375,
+          "all3": 14
+        },
+        "9": {
+          "n": 16,
+          "block": 2,
+          "clear": 13,
+          "recover": 0,
+          "held": 2,
+          "goal": 11,
+          "after": 11,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 36.0,
+          "clear_cost": 27.4375,
+          "mean_clips": 10.875,
+          "all3": 13
+        },
+        "10": {
+          "n": 16,
+          "block": 1,
+          "clear": 15,
+          "recover": 0,
+          "held": 1,
+          "goal": 14,
+          "after": 14,
+          "corrections": 0,
+          "alerts": 0,
+          "move_cost": 22.125,
+          "clear_cost": 15.5625,
+          "mean_clips": 5.4375,
+          "all3": 15
+        }
+      }
+    },
+    "current": {
+      "n": 48,
+      "block": 5,
+      "clear": 47,
+      "recover": 5,
+      "held": 5,
+      "goal": 44,
+      "after": 44,
+      "corrections": 5,
+      "alerts": 5,
+      "move_cost": 19.3958,
+      "clear_cost": 13.3542,
+      "mean_clips": 0.7292,
+      "all3": 15,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 2,
+          "clear": 16,
+          "recover": 2,
+          "held": 2,
+          "goal": 16,
+          "after": 16,
+          "corrections": 2,
+          "alerts": 2,
+          "move_cost": 13.375,
+          "clear_cost": 10.5625,
+          "mean_clips": 0.875,
+          "all3": 16
+        },
+        "9": {
+          "n": 16,
+          "block": 2,
+          "clear": 15,
+          "recover": 2,
+          "held": 2,
+          "goal": 13,
+          "after": 13,
+          "corrections": 2,
+          "alerts": 2,
+          "move_cost": 27.125,
+          "clear_cost": 18.4375,
+          "mean_clips": 0.875,
+          "all3": 15
+        },
+        "10": {
+          "n": 16,
+          "block": 1,
+          "clear": 16,
+          "recover": 1,
+          "held": 1,
+          "goal": 15,
+          "after": 15,
+          "corrections": 1,
+          "alerts": 1,
+          "move_cost": 17.6875,
+          "clear_cost": 11.0625,
+          "mean_clips": 0.4375,
+          "all3": 16
+        }
+      }
+    },
+    "memory": {
+      "n": 48,
+      "block": 5,
+      "clear": 47,
+      "recover": 5,
+      "held": 5,
+      "goal": 44,
+      "after": 44,
+      "corrections": 5,
+      "alerts": 5,
+      "move_cost": 19.3958,
+      "clear_cost": 13.3542,
+      "mean_clips": 0.7292,
+      "all3": 15,
+      "by_seed": {
+        "8": {
+          "n": 16,
+          "block": 2,
+          "clear": 16,
+          "recover": 2,
+          "held": 2,
+          "goal": 16,
+          "after": 16,
+          "corrections": 2,
+          "alerts": 2,
+          "move_cost": 13.375,
+          "clear_cost": 10.5625,
+          "mean_clips": 0.875,
+          "all3": 16
+        },
+        "9": {
+          "n": 16,
+          "block": 2,
+          "clear": 15,
+          "recover": 2,
+          "held": 2,
+          "goal": 13,
+          "after": 13,
+          "corrections": 2,
+          "alerts": 2,
+          "move_cost": 27.125,
+          "clear_cost": 18.4375,
+          "mean_clips": 0.875,
+          "all3": 15
+        },
+        "10": {
+          "n": 16,
+          "block": 1,
+          "clear": 16,
+          "recover": 1,
+          "held": 1,
+          "goal": 15,
+          "after": 15,
+          "corrections": 1,
+          "alerts": 1,
+          "move_cost": 17.6875,
+          "clear_cost": 11.0625,
+          "mean_clips": 0.4375,
+          "all3": 16
+        }
+      }
+    },
+    "original_current": {
+      "clear": {
+        "gained": [
+          "W05-8",
+          "W10-8",
+          "W05-9",
+          "W10-9",
+          "W10-10"
+        ],
+        "lost": []
+      },
+      "goal": {
+        "gained": [
+          "W05-8",
+          "W10-8",
+          "W05-9",
+          "W10-9",
+          "W10-10"
+        ],
+        "lost": []
+      },
+      "common": 39,
+      "moves": [
+        12.2308,
+        12.2308
+      ],
+      "px": [
+        25.8483,
+        25.8483
+      ]
+    },
+    "original_memory": {
+      "clear": {
+        "gained": [
+          "W05-8",
+          "W10-8",
+          "W05-9",
+          "W10-9",
+          "W10-10"
+        ],
+        "lost": []
+      },
+      "goal": {
+        "gained": [
+          "W05-8",
+          "W10-8",
+          "W05-9",
+          "W10-9",
+          "W10-10"
+        ],
+        "lost": []
+      },
+      "common": 39,
+      "moves": [
+        12.2308,
+        12.2308
+      ],
+      "px": [
+        25.8483,
+        25.8483
+      ]
+    },
+    "current_memory": {
+      "clear": {
+        "gained": [],
+        "lost": []
+      },
+      "goal": {
+        "gained": [],
+        "lost": []
+      },
+      "common": 44,
+      "moves": [
+        12.9773,
+        12.9773
+      ],
+      "px": [
+        27.4325,
+        27.4325
+      ]
+    }
+  },
+  "detector": {
+    "with_history": {
+      "current": {
+        "n": 645,
+        "positive": 406,
+        "alerts": 453,
+        "tp": 403,
+        "fp": 50
+      },
+      "memory": {
+        "n": 645,
+        "positive": 406,
+        "alerts": 448,
+        "tp": 403,
+        "fp": 45
+      },
+      "mismatch": {
+        "n": 645,
+        "positive": 406,
+        "alerts": 471,
+        "tp": 403,
+        "fp": 68
+      }
+    },
+    "initial": {
+      "current": {
+        "n": 240,
+        "positive": 0,
+        "alerts": 86,
+        "tp": 0,
+        "fp": 86
+      },
+      "memory": {
+        "n": 240,
+        "positive": 0,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0
+      },
+      "mismatch": {
+        "n": 240,
+        "positive": 0,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0
+      }
+    },
+    "surprise9": {
+      "current": {
+        "n": 48,
+        "positive": 45,
+        "alerts": 43,
+        "tp": 42,
+        "fp": 1
+      },
+      "memory": {
+        "n": 48,
+        "positive": 45,
+        "alerts": 43,
+        "tp": 42,
+        "fp": 1
+      },
+      "mismatch": {
+        "n": 48,
+        "positive": 45,
+        "alerts": 43,
+        "tp": 42,
+        "fp": 1
+      }
+    },
+    "standard": {
+      "current": {
+        "n": 51,
+        "positive": 0,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0
+      },
+      "memory": {
+        "n": 51,
+        "positive": 0,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0
+      },
+      "mismatch": {
+        "n": 51,
+        "positive": 0,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0
+      }
+    },
+    "ever_all": {
+      "memory": {
+        "n": 240,
+        "positive": 39,
+        "alerts": 109,
+        "tp": 35,
+        "fp": 74
+      },
+      "current": {
+        "n": 240,
+        "positive": 39,
+        "alerts": 134,
+        "tp": 35,
+        "fp": 99
+      }
+    },
+    "ever_surprise": {
+      "memory": {
+        "n": 48,
+        "positive": 11,
+        "alerts": 43,
+        "tp": 10,
+        "fp": 33
+      },
+      "current": {
+        "n": 48,
+        "positive": 11,
+        "alerts": 43,
+        "tp": 10,
+        "fp": 33
+      }
+    },
+    "ever_visible": {
+      "memory": {
+        "n": 48,
+        "positive": 11,
+        "alerts": 25,
+        "tp": 10,
+        "fp": 15
+      },
+      "current": {
+        "n": 48,
+        "positive": 11,
+        "alerts": 43,
+        "tp": 10,
+        "fp": 33
+      }
+    },
+    "ever_nearer": {
+      "memory": {
+        "n": 48,
+        "positive": 6,
+        "alerts": 5,
+        "tp": 5,
+        "fp": 0
+      },
+      "current": {
+        "n": 48,
+        "positive": 6,
+        "alerts": 5,
+        "tp": 5,
+        "fp": 0
+      }
+    },
+    "ever_farther": {
+      "memory": {
+        "n": 48,
+        "positive": 11,
+        "alerts": 36,
+        "tp": 10,
+        "fp": 26
+      },
+      "current": {
+        "n": 48,
+        "positive": 11,
+        "alerts": 43,
+        "tp": 10,
+        "fp": 33
+      }
+    },
+    "ever_standard": {
+      "memory": {
+        "n": 48,
+        "positive": 0,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0
+      },
+      "current": {
+        "n": 48,
+        "positive": 0,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0
+      }
+    }
+  }
+}

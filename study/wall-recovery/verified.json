@@ -1,0 +1,11 @@
+{
+  "protocol": "940899871fb2eb6b00a13cfd8f0a4b38125fd29674a1cc0a8942971ed22e86c5",
+  "receipt": "730afc23036d2210bfd58210febe82db6e6def0e7c1f382ead7237e326653b8e",
+  "issued": 21600,
+  "max_error": 0.0,
+  "files": {
+    "outcomes.csv": "b1068c05658284627054303408692716d274bcbb199768f922d07f0a055e79e5",
+    "archived.csv": "27bcb8eaca96828e382a87744cab36286b1f6414356f84fc77f39553c56918f0",
+    "paths.json": "fc35d8ca8fa213a6875e28b3e35b58054a495b6cef5dd69967135da0118cce8f"
+  }
+}

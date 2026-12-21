@@ -1,0 +1,30 @@
+{
+  "protocol": "e1691358f049136004c1c2ef7065f30adf8efee90318dcbd4589f27cabfbaee9",
+  "receipt": "dbb9cbbd776fc8b657e52ee46a6551635219e8825035edc84d2053704e5c62e8",
+  "queries": 546,
+  "commands": 0,
+  "checks": {
+    "8": {
+      "max_command_err": 1.7285346984863281e-06,
+      "max_position_err": 4.57763671875e-05,
+      "max_readout_err": 1.4856509062965984e-06
+    },
+    "9": {
+      "max_command_err": 1.6689300537109375e-06,
+      "max_position_err": 3.0517578125e-05,
+      "max_readout_err": 1.2806384297459061e-06
+    },
+    "10": {
+      "max_command_err": 1.5497207641601562e-06,
+      "max_position_err": 1.52587890625e-05,
+      "max_readout_err": 1.4200426319277426e-06
+    }
+  },
+  "rows": 588,
+  "sources": {
+    "score.py": "2cc3bef3b08a7ee22ccbc595683dda03525313e575883be4aa65ce6caab2c677",
+    "decisions.csv": "610cbb6ccc920ea357f6722379d17587175be129942fed7ea909ed358803ff15",
+    "attribution.csv": "66029d9cabae7bd0bcfe526d7d1d0c94d11e8c68df700923690d20855a3993f3",
+    "tails.csv": "c119c40b7d6af2433b25baee813aa8fc2fe885b20bffd1836b73c857d1b416fb"
+  }
+}

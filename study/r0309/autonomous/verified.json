@@ -1,0 +1,305 @@
+{
+  "protocol": "0a8414b2e5c31b25d2f127d56aa8b6bac88a77906910ce678b7dbfaf3ec76891",
+  "receipt": "f0e27c5ea5bb8724d522b4099b4f652125e28cea5e12df83360be904a249c8e4",
+  "issued": 630,
+  "results": {
+    "8": {
+      "comparison": {
+        "original": {
+          "hit": null,
+          "travel": 113.71530450604945,
+          "closest": 98.2096383206945
+        },
+        "manual": {
+          "hit": 112,
+          "travel": 268.4489522217627,
+          "closest": 6.8299076097961215
+        },
+        "auto": {
+          "hit": 116,
+          "travel": 280.1651099487184,
+          "closest": 5.747668028995946
+        }
+      },
+      "history": [
+        [
+          0,
+          "NE"
+        ],
+        [
+          38,
+          "SE"
+        ],
+        [
+          74,
+          "SW"
+        ],
+        [
+          108,
+          "NW"
+        ]
+      ],
+      "checks": [
+        {
+          "from_room": "NE",
+          "to": "SE",
+          "begin": 0,
+          "cleared": 38,
+          "switched": 38,
+          "match": true,
+          "opening": [
+            168.0,
+            112.0
+          ],
+          "aim": [
+            168.0,
+            136.0
+          ]
+        },
+        {
+          "from_room": "SE",
+          "to": "SW",
+          "begin": 38,
+          "cleared": 74,
+          "switched": 74,
+          "match": true,
+          "opening": [
+            112.0,
+            168.0
+          ],
+          "aim": [
+            88.0,
+            168.0
+          ]
+        },
+        {
+          "from_room": "SW",
+          "to": "NW",
+          "begin": 74,
+          "cleared": 108,
+          "switched": 108,
+          "match": true,
+          "opening": [
+            56.0,
+            112.0
+          ],
+          "aim": [
+            56.0,
+            88.0
+          ]
+        }
+      ],
+      "hit": 116,
+      "contacts": 0,
+      "max_center_error": 0.009302365965438774,
+      "max_command_error": 0.0,
+      "blocks": 25,
+      "switches": [
+        0,
+        38,
+        74,
+        108
+      ],
+      "real_goal_from": 108
+    },
+    "9": {
+      "comparison": {
+        "original": {
+          "hit": null,
+          "travel": 106.53709362977162,
+          "closest": 95.97422782268099
+        },
+        "manual": {
+          "hit": 110,
+          "travel": 269.5574017329962,
+          "closest": 7.87035480764212
+        },
+        "auto": {
+          "hit": 111,
+          "travel": 274.27602841516443,
+          "closest": 6.730819538188268
+        }
+      },
+      "history": [
+        [
+          0,
+          "NE"
+        ],
+        [
+          36,
+          "SE"
+        ],
+        [
+          70,
+          "SW"
+        ],
+        [
+          104,
+          "NW"
+        ]
+      ],
+      "checks": [
+        {
+          "from_room": "NE",
+          "to": "SE",
+          "begin": 0,
+          "cleared": 36,
+          "switched": 36,
+          "match": true,
+          "opening": [
+            168.0,
+            112.0
+          ],
+          "aim": [
+            168.0,
+            136.0
+          ]
+        },
+        {
+          "from_room": "SE",
+          "to": "SW",
+          "begin": 36,
+          "cleared": 70,
+          "switched": 70,
+          "match": true,
+          "opening": [
+            112.0,
+            168.0
+          ],
+          "aim": [
+            88.0,
+            168.0
+          ]
+        },
+        {
+          "from_room": "SW",
+          "to": "NW",
+          "begin": 70,
+          "cleared": 104,
+          "switched": 104,
+          "match": true,
+          "opening": [
+            56.0,
+            112.0
+          ],
+          "aim": [
+            56.0,
+            88.0
+          ]
+        }
+      ],
+      "hit": 111,
+      "contacts": 0,
+      "max_center_error": 0.008500313983889575,
+      "max_command_error": 0.0,
+      "blocks": 24,
+      "switches": [
+        0,
+        36,
+        70,
+        104
+      ],
+      "real_goal_from": 104
+    },
+    "10": {
+      "comparison": {
+        "original": {
+          "hit": null,
+          "travel": 105.60706524975086,
+          "closest": 95.68193451029599
+        },
+        "manual": {
+          "hit": 108,
+          "travel": 263.20967320973773,
+          "closest": 4.2843877902258
+        },
+        "auto": {
+          "hit": 111,
+          "travel": 272.95237503568507,
+          "closest": 4.353466293961758
+        }
+      },
+      "history": [
+        [
+          0,
+          "NE"
+        ],
+        [
+          36,
+          "SE"
+        ],
+        [
+          70,
+          "SW"
+        ],
+        [
+          104,
+          "NW"
+        ]
+      ],
+      "checks": [
+        {
+          "from_room": "NE",
+          "to": "SE",
+          "begin": 0,
+          "cleared": 36,
+          "switched": 36,
+          "match": true,
+          "opening": [
+            168.0,
+            112.0
+          ],
+          "aim": [
+            168.0,
+            136.0
+          ]
+        },
+        {
+          "from_room": "SE",
+          "to": "SW",
+          "begin": 36,
+          "cleared": 70,
+          "switched": 70,
+          "match": true,
+          "opening": [
+            112.0,
+            168.0
+          ],
+          "aim": [
+            88.0,
+            168.0
+          ]
+        },
+        {
+          "from_room": "SW",
+          "to": "NW",
+          "begin": 70,
+          "cleared": 104,
+          "switched": 104,
+          "match": true,
+          "opening": [
+            56.0,
+            112.0
+          ],
+          "aim": [
+            56.0,
+            88.0
+          ]
+        }
+      ],
+      "hit": 111,
+      "contacts": 0,
+      "max_center_error": 0.009109788728331047,
+      "max_command_error": 0.0,
+      "blocks": 24,
+      "switches": [
+        0,
+        36,
+        70,
+        104
+      ],
+      "real_goal_from": 104
+    }
+  },
+  "paths": "83c7be0c6368b63e4eea093ec5e50ae98865c36e4b3657ff000d4ac0bd893dd3"
+}

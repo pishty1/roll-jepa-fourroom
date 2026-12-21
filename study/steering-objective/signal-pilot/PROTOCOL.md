@@ -1,0 +1,22 @@
+# Can we label a useful steering decision?
+
+Training data pilot only. One local CPU run, three threads, shared lock and idle checks, seeds 8, 9, 10, frozen epoch 44. No fit, optimization, cloud, changes to the live system, retry, replacement, or held-out evaluation. Cap 37,800 issued commands including failed or unmatched calls. Preserve the journal and any errors.
+
+## Sample and paired actions
+
+Freeze PCG64 seed 2026122103 and 20 new layouts, four per closure pattern. One per pattern has smaller shifts, three have the old centre blocked. Mix both directions, with at least one offset magnitude absent from all earlier panels on every layout. Six one-door, six two-door and eight three-door routes. Select endpoints in room interiors with at least 1 px endpoint and 12 px pair separation in either orientation from earlier demonstrations, pilots, 1,440 routes, wall probes, N series, G17 and each other. Keep entire layouts training-only across seeds. Reserve all future evaluation layouts and exclude the pilot manifest there.
+
+Follow the current-picture teacher from move zero until first goal or move 210. Sample the first proposed adjustment per visual target stage, up to two stages per episode, only before move 180. Before the first adjustment the prefix is also unassisted. Later samples can have assisted prefixes. Do not resample repeated pushes at a stall within a stage. Keep up to one ordinary non-trigger anchor per stage (first such decision, at most four per episode), separate from paired examples.
+
+Immediately before each chosen action, clone environment including RNG, distractor and navigator state. B is the observed assisted suffix. A branches from the copy and omits just that adjustment, then returns to the same assisted policy. Share the recorded B suffix across nested forks, counting each actual issued call once. Replan on the usual nine moves or an earlier visual handoff. End at the first true goal event (distance strictly under 16) or absolute move 210. Allow no simulator state or outcomes in action selection. Preflight resets, parsing and copies with zero steps.
+
+Apply the frozen steering.py labels. Compare remaining moves and sum of consecutive RGB-located displacements from the fork. Accept B if only B arrives or if both arrive and B saves at least nine moves at ≤2.5 extra pixels, or saves ≥2.5 px without taking longer. KEEP if only A arrives or both arrive without a qualifying advantage. Withhold double misses. Separate A wins under the symmetric rule from default KEEP outcomes. Verify input hashes, unchanged weights, all recorded commands and switches, matching blue motion over shared time, exact independent physical replay and goal flags, and command regeneration within 0.00005. Report label changes using physical distance only as a diagnostic.
+
+## Feasibility screen
+
+Report triggers, paired outcomes by seed, layout, direction and stage, abstentions, accepted/rejected counts, label conflicts at identical 786-value inputs within a seed, and strength distribution. Save examples with the selected block's executed prefix, both frozen codes and the original bounded proposal. No future or grader data as features.
+
+Use these pilot criteria before recommending a larger selective data collection. They are practical screening thresholds, not evidence of generalization.
+- At least 30 resolved pairs, at least 70% resolved, ≥10 accepted and ≥10 rejected proposals, each spread across ≥5 layouts with ≥3 of each per seed. Report coverage of each direction and mark fewer than two accepted pushes in any direction as sparse.
+- No contradictory class labels on exact same-seed inputs, and at most 10% resolved decisions disagree with physical-distance grading.
+- For each resolved pair, compare its three frozen input vectors with the nearest resolved pair of the same seed from another layout. Unit-normalize each vector separately and sum squared distances, break ties by record order. Report balanced agreement on push versus KEEP (average of the two recalls) and direction agreement for accepted pushes. At least 60% pooled balanced agreement is a preliminary sign of local structure. No fitted classifier. If inconclusive, distinguish sparse data, default ties and weak local agreement. Analyze ordinary anchors separately. Shared prefixes, related seeds and small counts limit conclusions. The pilot does not establish that a trained head can navigate.

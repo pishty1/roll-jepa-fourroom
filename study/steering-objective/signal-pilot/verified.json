@@ -1,0 +1,12 @@
+{
+  "protocol": "077d81e9683f9e9e779a6ea7c7cf3ee714a651b3561e2d0eff5be0e312919a56",
+  "receipt": "004374e5ed60141a9fd7b3a33fc32143b7fe444f841bdc1efb9dae61115b57ba",
+  "issued": 7851,
+  "max_error": 0.0,
+  "files": {
+    "examples.npz": "2ec3b44b0883c790e9e0de3075cbd9d8d00f730fc0742d4f35e00fbdee183ab8",
+    "decisions.csv": "223e4cd720d806d2058535c1fe05089d12796f60b8d61788d8ebd2c018025f78",
+    "summary.json": "e76062863915d988e13e0ee818267e780c0f8b8abd9ed04cae947478bd9fd939",
+    "paths.json": "6692addc5d2b2d29337db0838a5aa1a376cd2cee5a97734e065e2ec25a5b2fb7"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "protocol": "e58eae95e499e68ef1f8209962d5543b239c6004df663c337382b392e7d719f5",
+  "receipt": "481b0af25f97f0c1a0eac4365b28910871281e374c21412541fe1fa01fa69451",
+  "issued": 50400,
+  "max_error": 0.0,
+  "interval_pp": [
+    14.166666666666666,
+    30.0
+  ],
+  "scores": "08822b7dfb9cadb493420aed08abdc5061456ad8e1fa4ef064a8fbeda0149eea",
+  "paths": "903c9167e8c2d30e212eb7b3846686bca37c0b7e282122714519cb090f28191a"
+}

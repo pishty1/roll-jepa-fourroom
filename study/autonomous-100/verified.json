@@ -1,0 +1,3839 @@
+{
+  "protocol": "2d24ae07f891b1765cdc8b3e3a57609892e9bd93c585d3733ae6775dcbce8005",
+  "receipt": "5cee9f28d1d9cf592e81366a22d2e8c751f91120b552148bebd2f57eae66ddff",
+  "issued": 63000,
+  "baseline_replayed": 63000,
+  "summary": {
+    "all": {
+      "n": 300,
+      "shared": 253,
+      "lost": [
+        [
+          "R0032",
+          8
+        ],
+        [
+          "R0035",
+          8
+        ]
+      ],
+      "gained": [
+        [
+          "R0274",
+          8
+        ],
+        [
+          "R0274",
+          9
+        ],
+        [
+          "R0274",
+          10
+        ],
+        [
+          "B0139",
+          8
+        ],
+        [
+          "B0139",
+          9
+        ],
+        [
+          "B0139",
+          10
+        ],
+        [
+          "R0313",
+          9
+        ],
+        [
+          "B0094",
+          8
+        ],
+        [
+          "B0094",
+          9
+        ],
+        [
+          "B0094",
+          10
+        ],
+        [
+          "R1149",
+          8
+        ],
+        [
+          "R1149",
+          9
+        ],
+        [
+          "R1149",
+          10
+        ],
+        [
+          "B0165",
+          8
+        ],
+        [
+          "B0165",
+          9
+        ],
+        [
+          "B0165",
+          10
+        ],
+        [
+          "R0624",
+          8
+        ],
+        [
+          "B0042",
+          8
+        ],
+        [
+          "B0042",
+          10
+        ],
+        [
+          "R0567",
+          8
+        ],
+        [
+          "B0224",
+          8
+        ],
+        [
+          "B0224",
+          9
+        ],
+        [
+          "B0224",
+          10
+        ],
+        [
+          "R1008",
+          10
+        ],
+        [
+          "R1005",
+          8
+        ],
+        [
+          "R1005",
+          9
+        ],
+        [
+          "R1005",
+          10
+        ],
+        [
+          "R0639",
+          8
+        ],
+        [
+          "R0639",
+          9
+        ],
+        [
+          "B0160",
+          8
+        ],
+        [
+          "B0160",
+          9
+        ],
+        [
+          "B0160",
+          10
+        ],
+        [
+          "R0364",
+          9
+        ],
+        [
+          "R0256",
+          10
+        ],
+        [
+          "R0209",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 255,
+        "hit": 64.81818181818181,
+        "travel": 156.97539863141853,
+        "contacts": 0.8260869565217391
+      },
+      "auto": {
+        "hits": 288,
+        "hit": 68.31225296442688,
+        "travel": 165.53942294946174,
+        "contacts": 1.0869565217391304
+      },
+      "hit_counts": [
+        42,
+        43,
+        168
+      ],
+      "travel_counts": [
+        58,
+        0,
+        195
+      ]
+    },
+    "id-B0009": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 80.0,
+        "travel": 188.3071397867395,
+        "contacts": 9.333333333333334
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 92.0,
+        "travel": 202.03865391866853,
+        "contacts": 15.333333333333334
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0042": {
+      "n": 3,
+      "shared": 1,
+      "lost": [],
+      "gained": [
+        [
+          "B0042",
+          8
+        ],
+        [
+          "B0042",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 1,
+        "hit": 94.0,
+        "travel": 205.4425858670051,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 91.0,
+        "travel": 220.0315795501398,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        1
+      ]
+    },
+    "id-B0052": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 86.66666666666667,
+        "travel": 208.84575543737208,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 93.33333333333333,
+        "travel": 225.01588145494838,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0060": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 80.33333333333333,
+        "travel": 196.7609780679536,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 84.66666666666667,
+        "travel": 204.91689825554752,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0081": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 70.66666666666667,
+        "travel": 170.39978634375964,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 80.33333333333333,
+        "travel": 196.29132290962988,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0094": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "B0094",
+          8
+        ],
+        [
+          "B0094",
+          9
+        ],
+        [
+          "B0094",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 3,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-B0101": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 90.33333333333333,
+        "travel": 220.2019778808136,
+        "contacts": 3.6666666666666665
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 95.33333333333333,
+        "travel": 232.11498562968484,
+        "contacts": 3.3333333333333335
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0105": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-B0139": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "B0139",
+          8
+        ],
+        [
+          "B0139",
+          9
+        ],
+        [
+          "B0139",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 3,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-B0156": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 92.0,
+        "travel": 216.31557791711143,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 95.33333333333333,
+        "travel": 233.85242323088153,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0160": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "B0160",
+          8
+        ],
+        [
+          "B0160",
+          9
+        ],
+        [
+          "B0160",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 3,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-B0165": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "B0165",
+          8
+        ],
+        [
+          "B0165",
+          9
+        ],
+        [
+          "B0165",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 3,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-B0178": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 67.66666666666667,
+        "travel": 163.25748981912182,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 77.0,
+        "travel": 189.67512169353526,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0210": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 72.0,
+        "travel": 176.71887527390183,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 81.0,
+        "travel": 195.56817794254997,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0224": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "B0224",
+          8
+        ],
+        [
+          "B0224",
+          9
+        ],
+        [
+          "B0224",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 3,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-B0226": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 72.0,
+        "travel": 173.1202355402081,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 78.0,
+        "travel": 191.7532130881899,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-B0237": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 75.0,
+        "travel": 184.68469209482365,
+        "contacts": 0.6666666666666666
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 77.33333333333333,
+        "travel": 190.49516076886798,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0007": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 46.0,
+        "travel": 113.28563250781293,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 46.666666666666664,
+        "travel": 113.42390915136004,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        1,
+        2
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0023": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 44.0,
+        "travel": 106.19786159190853,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 98.33333333333333,
+        "travel": 219.1124746385498,
+        "contacts": 5.333333333333333
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0026": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 65.33333333333333,
+        "travel": 159.94668470772208,
+        "contacts": 3.3333333333333335
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 91.66666666666667,
+        "travel": 204.16756806640228,
+        "contacts": 3.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0029": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 63.333333333333336,
+        "travel": 156.86763867667102,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 81.33333333333333,
+        "travel": 183.61665678671451,
+        "contacts": 5.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0032": {
+      "n": 3,
+      "shared": 2,
+      "lost": [
+        [
+          "R0032",
+          8
+        ]
+      ],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 67.0,
+        "travel": 164.7656578652592,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 2,
+        "hit": 110.5,
+        "travel": 259.4498113309684,
+        "contacts": 1.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        2
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0035": {
+      "n": 3,
+      "shared": 2,
+      "lost": [
+        [
+          "R0035",
+          8
+        ]
+      ],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 68.0,
+        "travel": 166.65348825142337,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 2,
+        "hit": 101.0,
+        "travel": 233.03677827844677,
+        "contacts": 0.5
+      },
+      "hit_counts": [
+        0,
+        0,
+        2
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0059": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 34.666666666666664,
+        "travel": 85.51916633661324,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 33.666666666666664,
+        "travel": 84.06890592907381,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0073": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 22.333333333333332,
+        "travel": 48.72358509257922,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 23.333333333333332,
+        "travel": 52.64085448805873,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0091": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 28.333333333333332,
+        "travel": 58.539751139700506,
+        "contacts": 9.333333333333334
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 28.333333333333332,
+        "travel": 58.6189559960526,
+        "contacts": 9.333333333333334
+      },
+      "hit_counts": [
+        0,
+        3,
+        0
+      ],
+      "travel_counts": [
+        2,
+        0,
+        1
+      ]
+    },
+    "id-R0106": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 86.0,
+        "travel": 211.56648265543228,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 80.66666666666667,
+        "travel": 182.74789792646456,
+        "contacts": 2.6666666666666665
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0112": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 97.33333333333333,
+        "travel": 225.44156486462055,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 55.333333333333336,
+        "travel": 121.90004884843165,
+        "contacts": 1.3333333333333333
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0119": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 89.0,
+        "travel": 214.1576485976549,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 70.0,
+        "travel": 160.28728617462994,
+        "contacts": 1.6666666666666667
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0157": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 33.333333333333336,
+        "travel": 77.31407966892772,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 31.0,
+        "travel": 74.98484573664346,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0169": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 52.0,
+        "travel": 122.47375429447634,
+        "contacts": 6.333333333333333
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 52.333333333333336,
+        "travel": 123.35233586200037,
+        "contacts": 6.333333333333333
+      },
+      "hit_counts": [
+        0,
+        2,
+        1
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0183": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 25.333333333333332,
+        "travel": 50.99700755515732,
+        "contacts": 8.333333333333334
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 25.666666666666668,
+        "travel": 51.82838966681234,
+        "contacts": 8.0
+      },
+      "hit_counts": [
+        0,
+        2,
+        1
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0209": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [
+        [
+          "R0209",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 2,
+        "hit": 94.0,
+        "travel": 223.71839238482715,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 92.5,
+        "travel": 229.10614104637995,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        1,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0211": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 45.333333333333336,
+        "travel": 110.94583973011423,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 48.0,
+        "travel": 116.79807144346604,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0232": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 59.666666666666664,
+        "travel": 121.09358077949406,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 50.0,
+        "travel": 114.13933887348189,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0235": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 26.0,
+        "travel": 64.25118529242216,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 26.333333333333332,
+        "travel": 63.05789161879013,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        2,
+        1
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0256": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [
+        [
+          "R0256",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 2,
+        "hit": 105.5,
+        "travel": 236.371817774176,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 111.5,
+        "travel": 271.13777627063064,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        2
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0262": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 97.0,
+        "travel": 240.05526704435178,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 103.0,
+        "travel": 254.69497285241735,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0274": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "R0274",
+          8
+        ],
+        [
+          "R0274",
+          9
+        ],
+        [
+          "R0274",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 3,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-R0294": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 17.666666666666668,
+        "travel": 42.911998792340306,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 17.333333333333332,
+        "travel": 42.480741097459294,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        2,
+        0
+      ],
+      "travel_counts": [
+        2,
+        0,
+        1
+      ]
+    },
+    "id-R0313": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [
+        [
+          "R0313",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 2,
+        "hit": 98.5,
+        "travel": 239.16561719202912,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 108.5,
+        "travel": 261.82418448304276,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        2
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0352": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 78.33333333333333,
+        "travel": 194.9028990767057,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 82.0,
+        "travel": 202.42790148742904,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0355": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 67.0,
+        "travel": 164.06997399489396,
+        "contacts": 0.3333333333333333
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 75.33333333333333,
+        "travel": 186.45854909562112,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0356": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 64.66666666666667,
+        "travel": 159.78099322668734,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 68.33333333333333,
+        "travel": 165.86028512179342,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0364": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [
+        [
+          "R0364",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 2,
+        "hit": 73.0,
+        "travel": 183.02705981815433,
+        "contacts": 0.5
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 78.5,
+        "travel": 194.77697888747758,
+        "contacts": 1.5
+      },
+      "hit_counts": [
+        0,
+        0,
+        2
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0373": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 79.0,
+        "travel": 196.02660460637722,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 80.66666666666667,
+        "travel": 199.8819542601882,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0374": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 97.0,
+        "travel": 241.13247425813162,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 100.66666666666667,
+        "travel": 250.79363869798445,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0391": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 52.333333333333336,
+        "travel": 131.2136367794237,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 52.333333333333336,
+        "travel": 131.02463610231737,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        1,
+        1
+      ],
+      "travel_counts": [
+        2,
+        0,
+        1
+      ]
+    },
+    "id-R0418": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 31.333333333333332,
+        "travel": 76.50742146137735,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 30.333333333333332,
+        "travel": 75.28636959551919,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0442": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 54.333333333333336,
+        "travel": 134.336499241616,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 56.0,
+        "travel": 138.4261423049528,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0449": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 87.33333333333333,
+        "travel": 216.82595548794018,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 89.0,
+        "travel": 222.05984215502755,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0478": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 56.666666666666664,
+        "travel": 142.40989685306204,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 57.333333333333336,
+        "travel": 143.25524864618788,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        1,
+        2
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0494": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 52.333333333333336,
+        "travel": 128.0479668443692,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 52.333333333333336,
+        "travel": 129.1345748550136,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        3,
+        0
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0521": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 2,
+        "hit": 32.0,
+        "travel": 79.70762420447565,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 2,
+        "hit": 32.5,
+        "travel": 80.2330771564742,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        1,
+        1
+      ],
+      "travel_counts": [
+        1,
+        0,
+        1
+      ]
+    },
+    "id-R0527": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 32.0,
+        "travel": 74.15135037404862,
+        "contacts": 5.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 34.0,
+        "travel": 77.83351939128242,
+        "contacts": 4.666666666666667
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0535": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 26.333333333333332,
+        "travel": 67.18655745207748,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 27.0,
+        "travel": 68.14773644733442,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        1,
+        2
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0560": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 34.0,
+        "travel": 81.01557531839066,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 33.666666666666664,
+        "travel": 81.02878594560715,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        2,
+        0
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0564": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 116.66666666666667,
+        "travel": 277.27876866458115,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 125.33333333333333,
+        "travel": 306.17579378015733,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0567": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [
+        [
+          "R0567",
+          8
+        ]
+      ],
+      "base": {
+        "hits": 2,
+        "hit": 116.0,
+        "travel": 283.48602407913563,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 125.5,
+        "travel": 313.1858766554488,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        2
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0576": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 101.0,
+        "travel": 247.0492997845457,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 111.66666666666667,
+        "travel": 276.03334496194105,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0587": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 62.0,
+        "travel": 151.8298290431678,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 65.0,
+        "travel": 157.98940373826517,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0602": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 67.0,
+        "travel": 164.83512900300767,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 70.0,
+        "travel": 173.66559685305302,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0622": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 108.66666666666667,
+        "travel": 264.56694448149113,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 118.66666666666667,
+        "travel": 293.3128031208555,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0624": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [
+        [
+          "R0624",
+          8
+        ]
+      ],
+      "base": {
+        "hits": 2,
+        "hit": 80.0,
+        "travel": 193.65914207998236,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 91.5,
+        "travel": 223.63664840614632,
+        "contacts": 1.5
+      },
+      "hit_counts": [
+        0,
+        0,
+        2
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R0627": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-R0639": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "R0639",
+          8
+        ],
+        [
+          "R0639",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 2,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-R0685": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 83.0,
+        "travel": 207.14848339765217,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 85.66666666666667,
+        "travel": 212.93201639785352,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0697": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 88.0,
+        "travel": 218.2944985890715,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 91.0,
+        "travel": 225.2833814048865,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0700": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 50.0,
+        "travel": 114.67511872353634,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 53.666666666666664,
+        "travel": 128.52634618579523,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0702": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 36.0,
+        "travel": 87.73528866775585,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 36.666666666666664,
+        "travel": 89.35298139005056,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        1,
+        2
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0706": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 23.333333333333332,
+        "travel": 57.54581164166504,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 23.666666666666668,
+        "travel": 58.44503245451302,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        2,
+        1
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R0732": {
+      "n": 3,
+      "shared": 1,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 1,
+        "hit": 80.0,
+        "travel": 135.78445196922627,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 1,
+        "hit": 64.0,
+        "travel": 123.46152879785524,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        1,
+        0,
+        0
+      ],
+      "travel_counts": [
+        1,
+        0,
+        0
+      ]
+    },
+    "id-R0744": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 63.0,
+        "travel": 155.07018229625984,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 66.0,
+        "travel": 161.5159397944444,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0775": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 31.0,
+        "travel": 70.58181380646333,
+        "contacts": 6.333333333333333
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 31.333333333333332,
+        "travel": 71.03562502854545,
+        "contacts": 6.333333333333333
+      },
+      "hit_counts": [
+        0,
+        2,
+        1
+      ],
+      "travel_counts": [
+        2,
+        0,
+        1
+      ]
+    },
+    "id-R0790": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 32.0,
+        "travel": 77.47097978828883,
+        "contacts": 1.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 32.0,
+        "travel": 77.90373139903784,
+        "contacts": 1.0
+      },
+      "hit_counts": [
+        0,
+        3,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0828": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 81.66666666666667,
+        "travel": 203.76568504130162,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 84.33333333333333,
+        "travel": 211.30137704492563,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0833": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 74.0,
+        "travel": 184.16919389471647,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 76.33333333333333,
+        "travel": 190.0019702643992,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0842": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 88.66666666666667,
+        "travel": 220.45267697585484,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 90.33333333333333,
+        "travel": 227.05040481952906,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0866": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 40.333333333333336,
+        "travel": 93.42195364466103,
+        "contacts": 8.666666666666666
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 42.333333333333336,
+        "travel": 96.22864550016631,
+        "contacts": 9.333333333333334
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0871": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 42.333333333333336,
+        "travel": 101.14261542434605,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 42.666666666666664,
+        "travel": 103.82513525195425,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        2,
+        1
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0888": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 109.66666666666667,
+        "travel": 268.354708998929,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 116.66666666666667,
+        "travel": 288.94904242656213,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0889": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 93.66666666666667,
+        "travel": 229.26600446786597,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 99.33333333333333,
+        "travel": 246.15986387967772,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0894": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 129.33333333333334,
+        "travel": 319.207791626666,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 139.33333333333334,
+        "travel": 350.00442281370283,
+        "contacts": 0.3333333333333333
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0908": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 33.0,
+        "travel": 82.42699109925464,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 33.0,
+        "travel": 81.87799046271296,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        3,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R0940": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 56.666666666666664,
+        "travel": 139.85812180236377,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 59.333333333333336,
+        "travel": 144.8757669839209,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0985": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 58.666666666666664,
+        "travel": 145.39526464326778,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 64.0,
+        "travel": 150.8569569510538,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R0994": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 63.666666666666664,
+        "travel": 157.8572866888483,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 69.66666666666667,
+        "travel": 164.69811286205143,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R1005": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "R1005",
+          8
+        ],
+        [
+          "R1005",
+          9
+        ],
+        [
+          "R1005",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 3,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id-R1008": {
+      "n": 3,
+      "shared": 2,
+      "lost": [],
+      "gained": [
+        [
+          "R1008",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 2,
+        "hit": 121.0,
+        "travel": 270.64582869788126,
+        "contacts": 1.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 118.0,
+        "travel": 290.09361441204646,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        2,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        2
+      ]
+    },
+    "id-R1011": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 115.66666666666667,
+        "travel": 287.34726375722704,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 124.66666666666667,
+        "travel": 307.7333701660752,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R1033": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 47.0,
+        "travel": 114.67032325833001,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 45.666666666666664,
+        "travel": 113.35657919063857,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        2,
+        0,
+        1
+      ]
+    },
+    "id-R1034": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 53.0,
+        "travel": 131.40447041024714,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 51.333333333333336,
+        "travel": 129.63774141201853,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        2,
+        0,
+        1
+      ]
+    },
+    "id-R1041": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 68.0,
+        "travel": 170.17587071316498,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 68.0,
+        "travel": 170.45832632318357,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        3,
+        0
+      ],
+      "travel_counts": [
+        2,
+        0,
+        1
+      ]
+    },
+    "id-R1049": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 43.0,
+        "travel": 104.05508051612553,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 41.0,
+        "travel": 101.63109329064817,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R1093": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 78.0,
+        "travel": 192.82203673912014,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 79.0,
+        "travel": 196.86196967620762,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R1094": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 65.0,
+        "travel": 160.4572299621453,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 66.66666666666667,
+        "travel": 166.134011636615,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        0,
+        3
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R1110": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 29.0,
+        "travel": 70.98214243047859,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 28.0,
+        "travel": 68.73052878787557,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        3,
+        0,
+        0
+      ],
+      "travel_counts": [
+        3,
+        0,
+        0
+      ]
+    },
+    "id-R1117": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 47.333333333333336,
+        "travel": 108.90869029382073,
+        "contacts": 6.333333333333333
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 47.0,
+        "travel": 109.98742939786645,
+        "contacts": 5.666666666666667
+      },
+      "hit_counts": [
+        1,
+        2,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        3
+      ]
+    },
+    "id-R1137": {
+      "n": 3,
+      "shared": 3,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 3,
+        "hit": 27.0,
+        "travel": 66.98324433152878,
+        "contacts": 0.0
+      },
+      "auto": {
+        "hits": 3,
+        "hit": 27.0,
+        "travel": 67.21147086381296,
+        "contacts": 0.0
+      },
+      "hit_counts": [
+        0,
+        3,
+        0
+      ],
+      "travel_counts": [
+        1,
+        0,
+        2
+      ]
+    },
+    "id-R1149": {
+      "n": 3,
+      "shared": 0,
+      "lost": [],
+      "gained": [
+        [
+          "R1149",
+          8
+        ],
+        [
+          "R1149",
+          9
+        ],
+        [
+          "R1149",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 0,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "auto": {
+        "hits": 3,
+        "hit": null,
+        "travel": null,
+        "contacts": null
+      },
+      "hit_counts": [
+        0,
+        0,
+        0
+      ],
+      "travel_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "doors-1": {
+      "n": 99,
+      "shared": 96,
+      "lost": [],
+      "gained": [],
+      "base": {
+        "hits": 96,
+        "hit": 38.458333333333336,
+        "travel": 91.29835383420196,
+        "contacts": 1.6041666666666667
+      },
+      "auto": {
+        "hits": 96,
+        "hit": 37.947916666666664,
+        "travel": 91.2072472247798,
+        "contacts": 1.5833333333333333
+      },
+      "hit_counts": [
+        29,
+        42,
+        25
+      ],
+      "travel_counts": [
+        49,
+        0,
+        47
+      ]
+    },
+    "doors-2": {
+      "n": 102,
+      "shared": 95,
+      "lost": [
+        [
+          "R0032",
+          8
+        ],
+        [
+          "R0035",
+          8
+        ]
+      ],
+      "gained": [
+        [
+          "R0274",
+          8
+        ],
+        [
+          "R0274",
+          9
+        ],
+        [
+          "R0274",
+          10
+        ],
+        [
+          "R0364",
+          9
+        ],
+        [
+          "R0209",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 97,
+        "hit": 72.49473684210527,
+        "travel": 178.13667968760794,
+        "contacts": 0.12631578947368421
+      },
+      "auto": {
+        "hits": 100,
+        "hit": 77.56842105263158,
+        "travel": 187.32125318427123,
+        "contacts": 0.6631578947368421
+      },
+      "hit_counts": [
+        10,
+        1,
+        84
+      ],
+      "travel_counts": [
+        9,
+        0,
+        86
+      ]
+    },
+    "doors-3": {
+      "n": 99,
+      "shared": 62,
+      "lost": [],
+      "gained": [
+        [
+          "B0139",
+          8
+        ],
+        [
+          "B0139",
+          9
+        ],
+        [
+          "B0139",
+          10
+        ],
+        [
+          "R0313",
+          9
+        ],
+        [
+          "B0094",
+          8
+        ],
+        [
+          "B0094",
+          9
+        ],
+        [
+          "B0094",
+          10
+        ],
+        [
+          "R1149",
+          8
+        ],
+        [
+          "R1149",
+          9
+        ],
+        [
+          "R1149",
+          10
+        ],
+        [
+          "B0165",
+          8
+        ],
+        [
+          "B0165",
+          9
+        ],
+        [
+          "B0165",
+          10
+        ],
+        [
+          "R0624",
+          8
+        ],
+        [
+          "B0042",
+          8
+        ],
+        [
+          "B0042",
+          10
+        ],
+        [
+          "R0567",
+          8
+        ],
+        [
+          "B0224",
+          8
+        ],
+        [
+          "B0224",
+          9
+        ],
+        [
+          "B0224",
+          10
+        ],
+        [
+          "R1008",
+          10
+        ],
+        [
+          "R1005",
+          8
+        ],
+        [
+          "R1005",
+          9
+        ],
+        [
+          "R1005",
+          10
+        ],
+        [
+          "R0639",
+          8
+        ],
+        [
+          "R0639",
+          9
+        ],
+        [
+          "B0160",
+          8
+        ],
+        [
+          "B0160",
+          9
+        ],
+        [
+          "B0160",
+          10
+        ],
+        [
+          "R0256",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 62,
+        "hit": 93.87096774193549,
+        "travel": 226.24434379585077,
+        "contacts": 0.6935483870967742
+      },
+      "auto": {
+        "hits": 92,
+        "hit": 101.14516129032258,
+        "travel": 247.25901967950318,
+        "contacts": 0.967741935483871
+      },
+      "hit_counts": [
+        3,
+        0,
+        59
+      ],
+      "travel_counts": [
+        0,
+        0,
+        62
+      ]
+    },
+    "panel-boundary": {
+      "n": 51,
+      "shared": 31,
+      "lost": [],
+      "gained": [
+        [
+          "B0139",
+          8
+        ],
+        [
+          "B0139",
+          9
+        ],
+        [
+          "B0139",
+          10
+        ],
+        [
+          "B0094",
+          8
+        ],
+        [
+          "B0094",
+          9
+        ],
+        [
+          "B0094",
+          10
+        ],
+        [
+          "B0165",
+          8
+        ],
+        [
+          "B0165",
+          9
+        ],
+        [
+          "B0165",
+          10
+        ],
+        [
+          "B0042",
+          8
+        ],
+        [
+          "B0042",
+          10
+        ],
+        [
+          "B0224",
+          8
+        ],
+        [
+          "B0224",
+          9
+        ],
+        [
+          "B0224",
+          10
+        ],
+        [
+          "B0160",
+          8
+        ],
+        [
+          "B0160",
+          9
+        ],
+        [
+          "B0160",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 31,
+        "hit": 79.16129032258064,
+        "travel": 190.36387452749742,
+        "contacts": 1.3225806451612903
+      },
+      "auto": {
+        "hits": 48,
+        "hit": 85.61290322580645,
+        "travel": 206.6192611686339,
+        "contacts": 1.8064516129032258
+      },
+      "hit_counts": [
+        1,
+        0,
+        30
+      ],
+      "travel_counts": [
+        0,
+        0,
+        31
+      ]
+    },
+    "panel-general": {
+      "n": 249,
+      "shared": 222,
+      "lost": [
+        [
+          "R0032",
+          8
+        ],
+        [
+          "R0035",
+          8
+        ]
+      ],
+      "gained": [
+        [
+          "R0274",
+          8
+        ],
+        [
+          "R0274",
+          9
+        ],
+        [
+          "R0274",
+          10
+        ],
+        [
+          "R0313",
+          9
+        ],
+        [
+          "R1149",
+          8
+        ],
+        [
+          "R1149",
+          9
+        ],
+        [
+          "R1149",
+          10
+        ],
+        [
+          "R0624",
+          8
+        ],
+        [
+          "R0567",
+          8
+        ],
+        [
+          "R1008",
+          10
+        ],
+        [
+          "R1005",
+          8
+        ],
+        [
+          "R1005",
+          9
+        ],
+        [
+          "R1005",
+          10
+        ],
+        [
+          "R0639",
+          8
+        ],
+        [
+          "R0639",
+          9
+        ],
+        [
+          "R0364",
+          9
+        ],
+        [
+          "R0256",
+          10
+        ],
+        [
+          "R0209",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 224,
+        "hit": 62.81531531531532,
+        "travel": 152.31304388917323,
+        "contacts": 0.7567567567567568
+      },
+      "auto": {
+        "hits": 240,
+        "hit": 65.8963963963964,
+        "travel": 159.80304914408188,
+        "contacts": 0.9864864864864865
+      },
+      "hit_counts": [
+        41,
+        43,
+        138
+      ],
+      "travel_counts": [
+        58,
+        0,
+        164
+      ]
+    },
+    "seed-8": {
+      "n": 100,
+      "shared": 84,
+      "lost": [
+        [
+          "R0032",
+          8
+        ],
+        [
+          "R0035",
+          8
+        ]
+      ],
+      "gained": [
+        [
+          "R0274",
+          8
+        ],
+        [
+          "B0139",
+          8
+        ],
+        [
+          "B0094",
+          8
+        ],
+        [
+          "R1149",
+          8
+        ],
+        [
+          "B0165",
+          8
+        ],
+        [
+          "R0624",
+          8
+        ],
+        [
+          "B0042",
+          8
+        ],
+        [
+          "R0567",
+          8
+        ],
+        [
+          "B0224",
+          8
+        ],
+        [
+          "R1005",
+          8
+        ],
+        [
+          "R0639",
+          8
+        ],
+        [
+          "B0160",
+          8
+        ]
+      ],
+      "base": {
+        "hits": 86,
+        "hit": 64.96428571428571,
+        "travel": 156.5696756289652,
+        "contacts": 0.8690476190476191
+      },
+      "auto": {
+        "hits": 96,
+        "hit": 68.05952380952381,
+        "travel": 164.32908587796243,
+        "contacts": 1.1904761904761905
+      },
+      "hit_counts": [
+        13,
+        17,
+        54
+      ],
+      "travel_counts": [
+        20,
+        0,
+        64
+      ]
+    },
+    "seed-9": {
+      "n": 100,
+      "shared": 84,
+      "lost": [],
+      "gained": [
+        [
+          "R0274",
+          9
+        ],
+        [
+          "B0139",
+          9
+        ],
+        [
+          "R0313",
+          9
+        ],
+        [
+          "B0094",
+          9
+        ],
+        [
+          "R1149",
+          9
+        ],
+        [
+          "B0165",
+          9
+        ],
+        [
+          "B0224",
+          9
+        ],
+        [
+          "R1005",
+          9
+        ],
+        [
+          "R0639",
+          9
+        ],
+        [
+          "B0160",
+          9
+        ],
+        [
+          "R0364",
+          9
+        ],
+        [
+          "R0209",
+          9
+        ]
+      ],
+      "base": {
+        "hits": 84,
+        "hit": 65.1547619047619,
+        "travel": 158.01301066086793,
+        "contacts": 0.8214285714285714
+      },
+      "auto": {
+        "hits": 96,
+        "hit": 68.88095238095238,
+        "travel": 167.24004905867355,
+        "contacts": 1.1547619047619047
+      },
+      "hit_counts": [
+        13,
+        13,
+        58
+      ],
+      "travel_counts": [
+        18,
+        0,
+        66
+      ]
+    },
+    "seed-10": {
+      "n": 100,
+      "shared": 85,
+      "lost": [],
+      "gained": [
+        [
+          "R0274",
+          10
+        ],
+        [
+          "B0139",
+          10
+        ],
+        [
+          "B0094",
+          10
+        ],
+        [
+          "R1149",
+          10
+        ],
+        [
+          "B0165",
+          10
+        ],
+        [
+          "B0042",
+          10
+        ],
+        [
+          "B0224",
+          10
+        ],
+        [
+          "R1008",
+          10
+        ],
+        [
+          "R1005",
+          10
+        ],
+        [
+          "B0160",
+          10
+        ],
+        [
+          "R0256",
+          10
+        ]
+      ],
+      "base": {
+        "hits": 85,
+        "hit": 64.34117647058824,
+        "travel": 156.3509435929753,
+        "contacts": 0.788235294117647
+      },
+      "auto": {
+        "hits": 96,
+        "hit": 68.0,
+        "travel": 165.0549020180753,
+        "contacts": 0.9176470588235294
+      },
+      "hit_counts": [
+        16,
+        13,
+        56
+      ],
+      "travel_counts": [
+        20,
+        0,
+        65
+      ]
+    }
+  },
+  "totals": {
+    "blocks": 7377,
+    "switches": 632,
+    "pending": 2,
+    "discrepancies": 0
+  },
+  "scores": "2b2ea3371bd1c71c32f9750411351be46b6c1defeb7c584b1784d63d33fddf2e",
+  "paths": "73233521f802ac785b8ca383a91a09c7c028183613e0d2edca8f850303590885"
+}
